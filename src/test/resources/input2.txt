@@ -1,0 +1,7 @@
+size 5
+add 5
+add 5
+add 3
+mv 5 1
+size 4
+add 1
